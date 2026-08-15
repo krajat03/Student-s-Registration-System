@@ -477,13 +477,3 @@ MySQL
 ```
 
 This prevents SQL and database-specific code from being scattered throughout the application.
-
----
-
-## 👨‍💻 Author
-
-**Rajat Kumar**
-
-B.Tech Computer Science & Engineering
-
----
